@@ -10,11 +10,11 @@
         "@solana/web3.js": "~1.99.0",
         "@sudobility/configs": "^0.0.91",
         "@sudobility/contracts": "^1.17.96",
-        "@sudobility/di": "^1.5.91",
-        "@sudobility/indexer_client": "^0.0.169",
+        "@sudobility/di": "^1.5.92",
+        "@sudobility/indexer_client": "^0.0.170",
         "@sudobility/mail_box_types": "^1.0.41",
         "@sudobility/types": "^1.11.3",
-        "@sudobility/wildduck_client": "^2.3.124",
+        "@sudobility/wildduck_client": "^2.3.125",
         "@tanstack/react-query": "~5.104.5",
         "@testing-library/dom": "~10.4.2",
         "@testing-library/jest-dom": "~7.0.1",
@@ -47,11 +47,11 @@
         "@bonfida/spl-name-service": ">=3.0.0",
         "@sudobility/configs": "^0.0.91",
         "@sudobility/contracts": "^1.17.96",
-        "@sudobility/di": "^1.5.91",
-        "@sudobility/indexer_client": "^0.0.169",
+        "@sudobility/di": "^1.5.92",
+        "@sudobility/indexer_client": "^0.0.170",
         "@sudobility/mail_box_types": "^1.0.41",
         "@sudobility/types": "^1.11.3",
-        "@sudobility/wildduck_client": "^2.3.124",
+        "@sudobility/wildduck_client": "^2.3.125",
         "@tanstack/react-query": ">=5.0.0",
         "react": ">=18.0.0",
         "viem": ">=2.0.0",
@@ -401,15 +401,15 @@
 
     "@sudobility/contracts": ["@sudobility/contracts@1.17.96", "https://npm.pkg.github.com/download/@sudobility/contracts/1.17.96/dcfe89c1dbfae1eedf28d750f6b7498b76773ec8", { "dependencies": { "@openzeppelin/contracts": "~5.4.0" }, "peerDependencies": { "@solana/spl-token": ">=0.4.0", "@solana/web3.js": ">=1.95.0", "@sudobility/configs": "^0.0.91", "@sudobility/mail_box_types": "^1.0.41", "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5.0.0", "buffer": ">=6.0.0", "react": "^18.0.0 || ^19.0.0", "react-native": ">=0.70.0", "react-native-get-random-values": ">=1.8.0", "react-native-url-polyfill": ">=2.0.0", "text-encoding": ">=0.7.0", "viem": ">=2.0.0" } }, "sha512-Qzt3yPemRI657XxZIXIVcb++sRZvLNYd2OOeRTdcLJld+XyDYFru/+Rzqpo2h14NN1ptBBYdyAC196iDm5HOLQ=="],
 
-    "@sudobility/di": ["@sudobility/di@1.5.91", "https://npm.pkg.github.com/download/@sudobility/di/1.5.91/5bdccb64b98d44119f84f0148e2a8c36a0d2e03a", { "peerDependencies": { "@notifee/react-native": ">=7.0.0", "@react-native-async-storage/async-storage": ">=1.19.0", "@react-native-community/netinfo": ">=9.0.0", "@react-native-firebase/analytics": ">=18.0.0", "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/messaging": ">=18.0.0", "@sudobility/types": "^1.11.2", "firebase": ">=11.0.0", "react": ">=18.0.0", "react-native": ">=0.70.0" } }, "sha512-9iC5Ug9SiO4bm+RvuvhHRu1WaxWb1XMkM0atsSdshTD3lh4DHZqWuTa7khScWwljaiuV7E/8YRVnxIkHoz2+aQ=="],
+    "@sudobility/di": ["@sudobility/di@1.5.92", "https://npm.pkg.github.com/download/@sudobility/di/1.5.92/1823a97dff47af21df45b7d1a89c22894605ba49", { "peerDependencies": { "@notifee/react-native": ">=7.0.0", "@react-native-async-storage/async-storage": ">=1.19.0", "@react-native-community/netinfo": ">=9.0.0", "@react-native-firebase/analytics": ">=18.0.0", "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/messaging": ">=18.0.0", "@sudobility/types": "^1.11.3", "firebase": ">=11.0.0", "react": ">=18.0.0", "react-native": ">=0.70.0" } }, "sha512-k/vW6Ih1ZXfy7hTk2o1SDl7B5uM/AK9ITrDwpazc9ioV5VK62zfUwXUCSUuYnSUTHUlv73lcrBzEe2vn5KIwSw=="],
 
-    "@sudobility/indexer_client": ["@sudobility/indexer_client@0.0.169", "https://npm.pkg.github.com/download/@sudobility/indexer_client/0.0.169/6fe045955615a38711336c404aa597b958233279", { "peerDependencies": { "@sudobility/configs": "^0.0.91", "@sudobility/di": "^1.5.91", "@sudobility/mail_box_types": "^1.0.41", "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0" } }, "sha512-U+e0fttrUH2eSPrWmgFRySeJFChQ/aAySm6Bc+T2TMgIOncdEKOWevzJq6MxYFvM76NrKoq7tMKxcS/KjQcGdg=="],
+    "@sudobility/indexer_client": ["@sudobility/indexer_client@0.0.170", "https://npm.pkg.github.com/download/@sudobility/indexer_client/0.0.170/9a2f646b27ce3ae0f45b6acc4c6415972047443d", { "peerDependencies": { "@sudobility/configs": "^0.0.91", "@sudobility/di": "^1.5.92", "@sudobility/mail_box_types": "^1.0.41", "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0" } }, "sha512-s/+gPFI2sjRcj2gIYXrThSjxFFEX6r3RL40DXZXZ8Z7NQgXAbqhWHUfReBzI1qDSJJDS3U77uFKwnQXqhmRvMw=="],
 
     "@sudobility/mail_box_types": ["@sudobility/mail_box_types@1.0.41", "https://npm.pkg.github.com/download/@sudobility/mail_box_types/1.0.41/126abef9302575e3b50882778b900279ca594244", { "peerDependencies": { "@sudobility/types": "^1.11.3" } }, "sha512-oDOMqjU2ew2Bsmqtq+ZhFT7ZpVKi4LKy1Dq/Bjpp/bazzTAlyTU7tcEGn1hsELk3CYJFVxjS2PFAvsS92BZSsQ=="],
 
     "@sudobility/types": ["@sudobility/types@1.11.3", "https://npm.pkg.github.com/download/@sudobility/types/1.11.3/b7f1501bb89ffdc505bf3114e8d65b55bf8bcee8", {}, "sha512-XswVTxAzl/44OKF45ZB6HN8gEDDsxSlHIjl0feed2JhKRrDtpToHApONa81D2g3s9y5rCyR8LVCjXI3HuBeGRQ=="],
 
-    "@sudobility/wildduck_client": ["@sudobility/wildduck_client@2.3.124", "https://npm.pkg.github.com/download/@sudobility/wildduck_client/2.3.124/a0adc3965b91b2a1aad10e1a7c0cfc32541629e6", { "peerDependencies": { "@sudobility/di": "^1.5.91", "@sudobility/mail_box_types": "^1.0.41", "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0" } }, "sha512-gl+Z4x8icWULvbKML3dFH63qEGpLOgAMS8qXjMPtzImcBx5KJ+MIX6nnp+fgV7ZZBQbH8vtP3THKdpZtF+OmnQ=="],
+    "@sudobility/wildduck_client": ["@sudobility/wildduck_client@2.3.125", "https://npm.pkg.github.com/download/@sudobility/wildduck_client/2.3.125/841cf33985c8a61255c13343170afa3f4bf57475", { "peerDependencies": { "@sudobility/di": "^1.5.92", "@sudobility/mail_box_types": "^1.0.41", "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0" } }, "sha512-sWwABPTY6yCLLyIZ7oI5T9H7VqIsiN9Zi1fUZIbz5mHaNHM6vzpVMozQFdBg+ChEN4+RurI+XHMZHryaPCz2eA=="],
 
     "@swc/helpers": ["@swc/helpers@0.5.23", "", { "dependencies": { "tslib": "^2.8.0" } }, "sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw=="],
 
