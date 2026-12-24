@@ -8,13 +8,13 @@
         "@bonfida/spl-name-service": "~3.0.26",
         "@eslint/js": "~10.0.1",
         "@solana/web3.js": "~1.99.0",
-        "@sudobility/configs": "^0.0.90",
-        "@sudobility/contracts": "^1.17.95",
+        "@sudobility/configs": "^0.0.91",
+        "@sudobility/contracts": "^1.17.96",
         "@sudobility/di": "^1.5.91",
-        "@sudobility/indexer_client": "^0.0.168",
-        "@sudobility/mail_box_types": "^1.0.40",
-        "@sudobility/types": "^1.11.2",
-        "@sudobility/wildduck_client": "^2.3.123",
+        "@sudobility/indexer_client": "^0.0.169",
+        "@sudobility/mail_box_types": "^1.0.41",
+        "@sudobility/types": "^1.11.3",
+        "@sudobility/wildduck_client": "^2.3.124",
         "@tanstack/react-query": "~5.104.5",
         "@testing-library/dom": "~10.4.2",
         "@testing-library/jest-dom": "~7.0.1",
@@ -45,13 +45,13 @@
       },
       "peerDependencies": {
         "@bonfida/spl-name-service": ">=3.0.0",
-        "@sudobility/configs": "^0.0.90",
-        "@sudobility/contracts": "^1.17.95",
+        "@sudobility/configs": "^0.0.91",
+        "@sudobility/contracts": "^1.17.96",
         "@sudobility/di": "^1.5.91",
-        "@sudobility/indexer_client": "^0.0.168",
-        "@sudobility/mail_box_types": "^1.0.40",
-        "@sudobility/types": "^1.11.2",
-        "@sudobility/wildduck_client": "^2.3.123",
+        "@sudobility/indexer_client": "^0.0.169",
+        "@sudobility/mail_box_types": "^1.0.41",
+        "@sudobility/types": "^1.11.3",
+        "@sudobility/wildduck_client": "^2.3.124",
         "@tanstack/react-query": ">=5.0.0",
         "react": ">=18.0.0",
         "viem": ">=2.0.0",
@@ -397,19 +397,19 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/configs": ["@sudobility/configs@0.0.90", "https://npm.pkg.github.com/download/@sudobility/configs/0.0.90/2951b820b8e3f1a83c0974c21a34c6c70c53f0e4", { "peerDependencies": { "@sudobility/types": "^1.11.2" } }, "sha512-y9KB50U2uSZNQcYoluCnLZvNwb7dmT18YIgqbI3EDHkTfuM//v+EnibRJU9Q8sWFIQ31ibEpLS9ge9RMB07iaQ=="],
+    "@sudobility/configs": ["@sudobility/configs@0.0.91", "https://npm.pkg.github.com/download/@sudobility/configs/0.0.91/6d80693f101e945d1d59812fe419690441d1ac42", { "peerDependencies": { "@sudobility/types": "^1.11.3" } }, "sha512-wiskumR8izEaH70Ue9kYKC+LmvdkcT7kCZg8zJwSK3inPQQHn7euorfy+kIjI1TZiMmGja7UJMYs9/H77SXDdg=="],
 
-    "@sudobility/contracts": ["@sudobility/contracts@1.17.95", "https://npm.pkg.github.com/download/@sudobility/contracts/1.17.95/ab45e88ace3e4a3847c0aed359636e9d5c8814a9", { "dependencies": { "@openzeppelin/contracts": "~5.4.0" }, "peerDependencies": { "@solana/spl-token": ">=0.4.0", "@solana/web3.js": ">=1.95.0", "@sudobility/configs": "^0.0.90", "@sudobility/mail_box_types": "^1.0.40", "@sudobility/types": "^1.11.2", "@tanstack/react-query": ">=5.0.0", "buffer": ">=6.0.0", "react": "^18.0.0 || ^19.0.0", "react-native": ">=0.70.0", "react-native-get-random-values": ">=1.8.0", "react-native-url-polyfill": ">=2.0.0", "text-encoding": ">=0.7.0", "viem": ">=2.0.0" } }, "sha512-vf9L8hw+xDrXRND19MDiscfWIlcAljKT7nQsV4Uq9VpiDEntaKuFYudfD7wb7LKGbMhgkYnVIQGVwWj0X2lFeQ=="],
+    "@sudobility/contracts": ["@sudobility/contracts@1.17.96", "https://npm.pkg.github.com/download/@sudobility/contracts/1.17.96/dcfe89c1dbfae1eedf28d750f6b7498b76773ec8", { "dependencies": { "@openzeppelin/contracts": "~5.4.0" }, "peerDependencies": { "@solana/spl-token": ">=0.4.0", "@solana/web3.js": ">=1.95.0", "@sudobility/configs": "^0.0.91", "@sudobility/mail_box_types": "^1.0.41", "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5.0.0", "buffer": ">=6.0.0", "react": "^18.0.0 || ^19.0.0", "react-native": ">=0.70.0", "react-native-get-random-values": ">=1.8.0", "react-native-url-polyfill": ">=2.0.0", "text-encoding": ">=0.7.0", "viem": ">=2.0.0" } }, "sha512-Qzt3yPemRI657XxZIXIVcb++sRZvLNYd2OOeRTdcLJld+XyDYFru/+Rzqpo2h14NN1ptBBYdyAC196iDm5HOLQ=="],
 
     "@sudobility/di": ["@sudobility/di@1.5.91", "https://npm.pkg.github.com/download/@sudobility/di/1.5.91/5bdccb64b98d44119f84f0148e2a8c36a0d2e03a", { "peerDependencies": { "@notifee/react-native": ">=7.0.0", "@react-native-async-storage/async-storage": ">=1.19.0", "@react-native-community/netinfo": ">=9.0.0", "@react-native-firebase/analytics": ">=18.0.0", "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/messaging": ">=18.0.0", "@sudobility/types": "^1.11.2", "firebase": ">=11.0.0", "react": ">=18.0.0", "react-native": ">=0.70.0" } }, "sha512-9iC5Ug9SiO4bm+RvuvhHRu1WaxWb1XMkM0atsSdshTD3lh4DHZqWuTa7khScWwljaiuV7E/8YRVnxIkHoz2+aQ=="],
 
-    "@sudobility/indexer_client": ["@sudobility/indexer_client@0.0.168", "https://npm.pkg.github.com/download/@sudobility/indexer_client/0.0.168/41fbbdfe78998806fe7bc15470cfe970393c9784", { "peerDependencies": { "@sudobility/configs": "^0.0.90", "@sudobility/di": "^1.5.91", "@sudobility/mail_box_types": "^1.0.40", "@sudobility/types": "^1.11.2", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0" } }, "sha512-fB3ls9GfPYHHLw9v2NjHZevVSN7Y3Yn0AbIvMg92ZF4OSGGpezwTKBeohUAXDtmtQe8O2/g3doIGAJdRslwVtg=="],
+    "@sudobility/indexer_client": ["@sudobility/indexer_client@0.0.169", "https://npm.pkg.github.com/download/@sudobility/indexer_client/0.0.169/6fe045955615a38711336c404aa597b958233279", { "peerDependencies": { "@sudobility/configs": "^0.0.91", "@sudobility/di": "^1.5.91", "@sudobility/mail_box_types": "^1.0.41", "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0" } }, "sha512-U+e0fttrUH2eSPrWmgFRySeJFChQ/aAySm6Bc+T2TMgIOncdEKOWevzJq6MxYFvM76NrKoq7tMKxcS/KjQcGdg=="],
 
-    "@sudobility/mail_box_types": ["@sudobility/mail_box_types@1.0.40", "https://npm.pkg.github.com/download/@sudobility/mail_box_types/1.0.40/8d81dc9fb4880c2af1e2f80650b37539bae3be1d", { "peerDependencies": { "@sudobility/types": "^1.11.2" } }, "sha512-kmtn0wnpsGEb36YGqbAFQvB4QOivGoLYlOk7TDnAYoG93Kh8B7c8EmHP5V6dtIO73itkq9Ht2FAwpiLF4HbefA=="],
+    "@sudobility/mail_box_types": ["@sudobility/mail_box_types@1.0.41", "https://npm.pkg.github.com/download/@sudobility/mail_box_types/1.0.41/126abef9302575e3b50882778b900279ca594244", { "peerDependencies": { "@sudobility/types": "^1.11.3" } }, "sha512-oDOMqjU2ew2Bsmqtq+ZhFT7ZpVKi4LKy1Dq/Bjpp/bazzTAlyTU7tcEGn1hsELk3CYJFVxjS2PFAvsS92BZSsQ=="],
 
-    "@sudobility/types": ["@sudobility/types@1.11.2", "https://npm.pkg.github.com/download/@sudobility/types/1.11.2/d6d0b1809eaca31ef737646032cc431111b58a49", {}, "sha512-gg+bPtcOGNETDt9oNdjcn7R22EfFWmRxMOhj0ADwulBJ9tJ4NaMaXkrTtkWF+figSDZqmD9a9kodgOHseq8gsQ=="],
+    "@sudobility/types": ["@sudobility/types@1.11.3", "https://npm.pkg.github.com/download/@sudobility/types/1.11.3/b7f1501bb89ffdc505bf3114e8d65b55bf8bcee8", {}, "sha512-XswVTxAzl/44OKF45ZB6HN8gEDDsxSlHIjl0feed2JhKRrDtpToHApONa81D2g3s9y5rCyR8LVCjXI3HuBeGRQ=="],
 
-    "@sudobility/wildduck_client": ["@sudobility/wildduck_client@2.3.123", "https://npm.pkg.github.com/download/@sudobility/wildduck_client/2.3.123/36bf5e1e539354a733a529e64505f96743c3f50a", { "peerDependencies": { "@sudobility/di": "^1.5.91", "@sudobility/mail_box_types": "^1.0.40", "@sudobility/types": "^1.11.2", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0" } }, "sha512-yUYwqATsw2p7sdzx85WaheFl215hneDYg+4AKanfORRF5ipr0XmZtaeBGN/URoVLzXVpWWhqf7EdatmX/0NL5A=="],
+    "@sudobility/wildduck_client": ["@sudobility/wildduck_client@2.3.124", "https://npm.pkg.github.com/download/@sudobility/wildduck_client/2.3.124/a0adc3965b91b2a1aad10e1a7c0cfc32541629e6", { "peerDependencies": { "@sudobility/di": "^1.5.91", "@sudobility/mail_box_types": "^1.0.41", "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5.0.0", "react": ">=18.0.0" } }, "sha512-gl+Z4x8icWULvbKML3dFH63qEGpLOgAMS8qXjMPtzImcBx5KJ+MIX6nnp+fgV7ZZBQbH8vtP3THKdpZtF+OmnQ=="],
 
     "@swc/helpers": ["@swc/helpers@0.5.23", "", { "dependencies": { "tslib": "^2.8.0" } }, "sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw=="],
 
